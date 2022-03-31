@@ -1,4 +1,4 @@
-#  Welcome to the Audio-book wiki!
+#  Welcome to the Audio-book!
  In this project, I will take you through how to convert a PDF to Audiobook using Python.
  An audiobook is a recording of a book.
  At the end of this project, you will learn to convert any pdf book into an audiobook
@@ -15,7 +15,7 @@ import pyttsx3
 import pdf plumber
 import PyPDF2
 
-**1. The first step is to give the location and name of the pdf file that we can convert to an audiobook:**
+**1. The first step is to give the location and name of the pdf file that we can convert into an audiobook:**
 file = 'C:/Users/<user_name>/Desktop/Book.pdf'
 ![image](https://user-images.githubusercontent.com/94787545/161062981-8780c281-d6d4-4c22-9aa2-d85381cc746d.png)
 
@@ -23,7 +23,7 @@ file = 'C:/Users/<user_name>/Desktop/Book.pdf'
 
 #Creating a PDF File Object
 pdfFileObj = open(file, 'rb')
-# creating a pdf reader object
+#creating a pdf reader object
 pdfReader = PyPDF2.PdfFileReader(pdfFileObj)
 #Get the number of pages
 pages = pdfReader.numPages
