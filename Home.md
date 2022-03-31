@@ -22,10 +22,15 @@ file = 'C:/Users/<user_name>/Desktop/Book.pdf'
 **2.The second step is to get the number of pages present in the PDF file:**
 
 #Creating a PDF File Object
+
 pdfFileObj = open(file, 'rb')
+
 #creating a pdf reader object
+
 pdfReader = PyPDF2.PdfFileReader(pdfFileObj)
+
 #Get the number of pages
+
 pages = pdfReader.numPages
 
 **3. Now we need to loop through the number of pages in the audiobook and then convert them into audiobooks by using text to speech:**
